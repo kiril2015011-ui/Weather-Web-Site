@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: white;
+        }
+
+        .cardD {
+            display: flex;
+            flex-direction: column;
+            justify-content: end;
+            align-items: center;
+            width: 500px;
+            height: 70px;
+            padding: 20px;
+            background: rgba(210, 210, 210, 0.1);
+            border: 5px solid brown;
+            border-radius: 20px;        }
+
+        #Icon {
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            left: 49%;
+            top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="cardD">
+    <img src='Icon.png' id='Icon'>
+    <div>
+        <input id="input" type="text" placeholder="Напишите Город...">
+        <button onclick="WeatherFetch()">Сделать Запрос</button>
+    </div>
+</div>
+
+<script src="Friend.js"></script>
+</body>
+</html>
